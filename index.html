@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Imersão Presencial MAM · Um dia dentro de uma operação com mais de 120 minimercados | Ivan Damha</title>
+<meta name="description" content="Imersão presencial de um dia em Campinas/SP com Ivan Damha: centro de distribuição, visita a loja, mix, precificação, financeiro e comercial. 20 cadeiras. Sábado, 27/02/2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B1120; --bg2:#0F172A; --card:#141E33; --line:rgba(255,255,255,.09);
+  --txt:#F1F5F9; --muted:#9CA9BE; --amber:#F5A623; --amber2:#EA6A24;
+  --grad:linear-gradient(100deg,#F5A623,#EA6A24);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Inter',sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.18;letter-spacing:-.02em}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:18px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--grad);border-radius:2px}
+
+/* topbar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(11,17,32,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:'Sora',sans-serif;font-weight:800;font-size:17px;letter-spacing:.02em}
+.logo span{color:var(--amber)}
+.top-badge{font-size:13px;color:var(--muted)}
+.top-badge b{color:var(--txt)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--grad);color:#12100B;font-weight:700;font-family:'Sora',sans-serif;font-size:17px;padding:18px 36px;border-radius:14px;text-decoration:none;box-shadow:0 10px 34px rgba(234,106,36,.35);transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 44px rgba(234,106,36,.5)}
+.btn svg{flex:none}
+.btn-note{margin-top:14px;font-size:13.5px;color:var(--muted);display:flex;align-items:center;gap:7px}
+.btn-note svg{flex:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:76px 0 64px}
+.hero::before{content:"";position:absolute;top:-220px;right:-160px;width:640px;height:640px;background:radial-gradient(circle,rgba(234,106,36,.16),transparent 65%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative}
+.hero h1{font-size:clamp(30px,4.4vw,48px);font-weight:800;margin-bottom:22px}
+.hero .sub{font-size:18.5px;color:var(--muted);margin-bottom:34px;max-width:560px}
+.hero .sub b{color:var(--txt)}
+.hero-photo{position:relative}
+.hero-photo img{border-radius:20px;border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.hero-tag{position:absolute;left:-18px;bottom:26px;background:rgba(15,23,42,.92);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:13px 18px;font-size:13.5px;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.hero-tag b{display:block;font-family:'Sora',sans-serif;font-size:19px;color:var(--amber)}
+
+/* stats */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:34px 24px}
+.stat b{display:block;font-family:'Sora',sans-serif;font-size:clamp(24px,3vw,32px);font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:13.5px;color:var(--muted)}
+.stats-note{padding:0 24px 16px;font-size:12px;color:#64748B;text-align:center}
+
+/* sections */
+section{padding:84px 0}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;margin-bottom:16px}
+.sec-head p{color:var(--muted);font-size:17px}
+
+/* authority */
+.auth .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.auth img{border-radius:20px;border:1px solid var(--line);box-shadow:0 26px 54px rgba(0,0,0,.4)}
+.auth h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;margin-bottom:18px}
+.auth p{color:var(--muted);margin-bottom:16px;font-size:16.5px}
+.auth p b{color:var(--txt)}
+.auth ul{list-style:none;margin-top:24px;display:grid;gap:13px}
+.auth li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:var(--txt)}
+.auth li svg{flex:none;margin-top:3px}
+
+/* decisões */
+.dec{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px 28px;position:relative;transition:transform .18s ease,border-color .18s ease}
+.dcard:hover{transform:translateY(-4px);border-color:rgba(245,166,35,.45)}
+.dcard .num{font-family:'Sora',sans-serif;font-weight:800;font-size:15px;color:#12100B;background:var(--grad);width:38px;height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.dcard h3{font-size:19px;margin-bottom:12px}
+.dcard p{color:var(--muted);font-size:15px}
+
+/* aula checklist */
+.aula-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.check{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:15px;padding:20px 22px}
+.check svg{flex:none;margin-top:2px}
+.check b{display:block;font-size:15.5px;margin-bottom:3px}
+.check span{font-size:14px;color:var(--muted)}
+
+/* história / timeline */
+.story{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story .lead{font-size:17px;color:var(--muted);max-width:720px;margin-bottom:44px}
+.story .lead b{color:var(--txt)}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.tl::before{content:"";position:absolute;top:9px;left:2%;right:2%;height:2px;background:linear-gradient(90deg,rgba(245,166,35,.7),rgba(234,106,36,.15))}
+.tstep{padding:0 18px 0 0;position:relative}
+.tstep::before{content:"";display:block;width:18px;height:18px;border-radius:50%;background:var(--bg2);border:3px solid var(--amber);margin-bottom:16px;position:relative;z-index:1}
+.tstep b{display:block;font-family:'Sora',sans-serif;font-size:16px;margin-bottom:6px}
+.tstep span{font-size:14px;color:var(--muted)}
+
+/* quem é / não é */
+.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.fit{border-radius:18px;padding:34px 30px;border:1px solid var(--line)}
+.fit.yes{background:linear-gradient(160deg,rgba(245,166,35,.09),rgba(234,106,36,.03));border-color:rgba(245,166,35,.35)}
+.fit.no{background:var(--card)}
+.fit h3{font-size:19px;margin-bottom:20px;display:flex;align-items:center;gap:10px}
+.fit ul{list-style:none;display:grid;gap:13px}
+.fit li{display:flex;gap:11px;align-items:flex-start;font-size:15px;color:var(--muted)}
+.fit li b{color:var(--txt)}
+.fit li svg{flex:none;margin-top:3px}
+
+/* faq */
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq summary{cursor:pointer;padding:20px 24px;font-weight:600;font-size:16px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:'Sora',sans-serif;font-size:22px;color:var(--amber);flex:none;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 24px 22px;color:var(--muted);font-size:15px}
+
+/* cta final */
+.final{padding:90px 0}
+.final .box{background:var(--card);border:1px solid rgba(245,166,35,.4);border-radius:26px;padding:64px 40px;text-align:center;position:relative;overflow:hidden}
+.final .box::before{content:"";position:absolute;top:-160px;left:50%;transform:translateX(-50%);width:560px;height:340px;background:radial-gradient(ellipse,rgba(234,106,36,.22),transparent 68%)}
+.final h2{font-size:clamp(26px,3.6vw,40px);font-weight:800;margin-bottom:16px;position:relative}
+.final p{color:var(--muted);max-width:600px;margin:0 auto 34px;font-size:17px;position:relative}
+.final .btn{position:relative}
+.final .btn-note{justify-content:center}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:36px 0;background:var(--bg2)}
+footer .wrap{display:flex;flex-direction:column;gap:12px}
+footer p{font-size:12.5px;color:#64748B;max-width:860px}
+footer .brand{font-family:'Sora',sans-serif;font-weight:700;font-size:14px;color:var(--muted)}
+
+@media(max-width:900px){
+  .hero .wrap,.auth .wrap{grid-template-columns:1fr;gap:36px}
+  .hero{padding:48px 0 44px}
+  .hero-photo{max-width:340px;margin:0 auto}
+  .hero-tag{left:12px}
+  .auth img{max-width:340px}
+  .stats .wrap{grid-template-columns:1fr 1fr;gap:26px 12px;padding:28px 24px}
+  section{padding:60px 0}
+  .dec-grid,.aula-grid,.fit-grid{grid-template-columns:1fr}
+  .tl{grid-template-columns:1fr;gap:26px}
+  .tl::before{top:2%;bottom:2%;left:8px;right:auto;width:2px;height:auto;background:linear-gradient(180deg,rgba(245,166,35,.7),rgba(234,106,36,.15))}
+  .tstep{padding-left:38px}
+  .tstep::before{position:absolute;left:0;top:2px;margin:0}
+  .top-badge{display:none}
+  .btn{width:100%;font-size:16px}
+}
+</style>
+
+<style>
+/* ---- específicos do evento ---- */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600}
+.chip svg{flex:none}
+.chip.hot{border-color:rgba(245,166,35,.55);color:var(--amber)}
+
+.video{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#000;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px;
+  background:linear-gradient(160deg,rgba(245,166,35,.14),rgba(11,17,32,.95)),url("img/fundo.jpg") center/cover}
+.video-ph .play{width:72px;height:72px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 34px rgba(234,106,36,.5)}
+.video-ph b{font-family:'Sora',sans-serif;font-size:18px}
+.video-ph span{font-size:13.5px;color:var(--muted)}
+.video-cap{margin-top:14px;font-size:13.5px;color:var(--muted);text-align:center}
+
+/* agenda */
+.agenda{display:grid;gap:14px}
+.slot{display:grid;grid-template-columns:92px 1fr;gap:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;align-items:start}
+.slot.big{border-color:rgba(245,166,35,.4);background:linear-gradient(160deg,rgba(245,166,35,.08),var(--card))}
+.slot time{font-family:'Sora',sans-serif;font-weight:800;font-size:18px;color:var(--amber)}
+.slot .tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#12100B;background:var(--grad);border-radius:6px;padding:3px 8px;margin-bottom:8px}
+.slot h3{font-size:18px;margin-bottom:6px}
+.slot p{color:var(--muted);font-size:15px}
+.slot ul{list-style:none;margin-top:10px;display:grid;gap:6px}
+.slot li{font-size:14.5px;color:var(--muted);padding-left:18px;position:relative}
+.slot li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:2px;background:var(--amber)}
+.agenda-note{margin-top:18px;font-size:13px;color:#64748B}
+
+/* oferta */
+.offer{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.price-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:20px;align-items:stretch}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px 28px;display:flex;flex-direction:column}
+.pcard.main{border-color:rgba(245,166,35,.6);box-shadow:0 24px 60px rgba(234,106,36,.18);position:relative}
+.pcard .ribbon{position:absolute;top:-13px;left:28px;background:var(--grad);color:#12100B;font-weight:800;font-family:'Sora',sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:8px}
+.pcard h3{font-size:18px;margin-bottom:6px}
+.pcard .who{font-size:14px;color:var(--muted);margin-bottom:20px}
+.pcard .val{font-family:'Sora',sans-serif;font-weight:800;font-size:40px;line-height:1;margin-bottom:6px}
+.pcard .val small{font-size:16px;font-weight:600;color:var(--muted)}
+.pcard .cond{font-size:14px;color:var(--muted);margin-bottom:22px}
+.pcard ul{list-style:none;display:grid;gap:10px;margin-bottom:26px;flex:1}
+.pcard li{display:flex;gap:10px;font-size:14.5px;color:var(--txt)}
+.pcard li svg{flex:none;margin-top:3px}
+.btn.ghost{background:transparent;color:var(--txt);border:1.5px solid rgba(245,166,35,.6);box-shadow:none;font-size:15.5px;padding:15px 22px}
+.btn.ghost:hover{background:rgba(245,166,35,.08)}
+.pcard .btn{width:100%;font-size:16px;padding:16px 20px}
+.scarcity{margin-top:28px;display:flex;align-items:center;justify-content:center;gap:12px;font-size:15px;color:var(--muted);text-align:center}
+.scarcity b{color:var(--amber)}
+
+.prev-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.auth img{width:100%;height:auto;aspect-ratio:531/660;object-fit:cover}
+.pending{outline:2px dashed #EF4444;outline-offset:3px}
+
+@media(max-width:900px){
+  .price-grid,.prev-grid{grid-template-columns:1fr}
+  .pcard.main{order:-1}
+  .slot{grid-template-columns:1fr;gap:6px;padding:20px}
+  .chips{gap:8px}
+  .chip{font-size:13px;padding:8px 13px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="logo">IVAN <span>DAMHA</span></div>
+    <div class="top-badge">Imersão presencial · <b>27/02/2027</b> · Campinas/SP · <b>20 cadeiras</b></div>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Imersão presencial com Ivan Damha</span>
+      <h1>Um dia inteiro dentro de uma operação com <span class="hl">mais de 120 minimercados autônomos</span></h1>
+      <p class="sub">Você entra no nosso <b>centro de distribuição</b>, visita uma <b>loja funcionando</b> e passa o dia comigo vendo, ao vivo, como a gente organiza, compra, precifica e vende. <b>Tudo o que você precisa saber para operar um minimercado, visto de perto.</b></p>
+      <div class="chips">
+        <span class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="3" stroke="#F5A623" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="#F5A623" stroke-width="2" stroke-linecap="round"/></svg>Sábado, 27 de fevereiro</span>
+        <span class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z" stroke="#F5A623" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="#F5A623"/></svg>Campinas/SP</span>
+        <span class="chip hot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3.5" stroke="#F5A623" stroke-width="2"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.5a3.5 3.5 0 010 7M18.5 14.8c1.6.8 2.6 2.5 3 5.2" stroke="#F5A623" stroke-width="2" stroke-linecap="round"/></svg>Só 20 cadeiras</span>
+      </div>
+      <a class="btn" href="#ingresso">Quero garantir minha cadeira
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="#12100B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <div class="btn-note">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 2L4 6v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6l-8-4z" stroke="#9CA9BE" stroke-width="2" fill="none"/></svg>
+        R$ 1.499 em até 12x · leve seu sócio ou cônjuge por + R$ 500
+      </div>
+    </div>
+    <div>
+      <div class="video" id="aftermovie">
+        <div class="video-ph">
+          <div class="play"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5z" fill="#12100B"/></svg></div>
+          <b>Aftermovie da última turma</b>
+          <span>21 de novembro de 2026 · Campinas/SP</span>
+        </div>
+      </div>
+      <p class="video-cap">Turma de 21/11/2026, feita só para mentorados. Agora aberta ao público.</p>
+    </div>
+  </div>
+</header>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>+120</b><span>minimercados na operação que você vai visitar</span></div>
+    <div class="stat"><b>1 dia</b><span>imersivo, do centro de distribuição até a loja</span></div>
+    <div class="stat"><b>20</b><span>cadeiras por turma, para dar tempo de perguntar</span></div>
+    <div class="stat"><b>Livro</b><span>autografado de presente para cada participante</span></div>
+  </div>
+</div>
+
+<!-- POR QUE PRESENCIAL -->
+<section class="auth">
+  <div class="wrap">
+    <img src="img/ivan.jpg" alt="Ivan Damha em frente a um minimercado autônomo" width="531" height="660" loading="lazy">
+    <div>
+      <span class="eyebrow">Por que presencial</span>
+      <h2>Tem coisa que vídeo nenhum mostra</h2>
+      <p>Na internet você vê a loja bonita. O que faz uma operação dar lucro está <b>atrás dela</b>: como o estoque chega, quem repõe, como se decide o que comprar, quanto cada produto precisa render e como os números são acompanhados toda semana.</p>
+      <p>Nesse dia eu abro tudo isso para você. Você vai <b>dentro da Get &amp; Go</b>, a operação com mais de 120 mercados que eu construí, e vê a engrenagem rodando de verdade. Sem slide bonito, sem teoria.</p>
+      <ul>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="rgba(245,166,35,.15)"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Você vê o centro de distribuição por dentro</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="rgba(245,166,35,.15)"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Você pisa numa loja funcionando e entende cada decisão de gôndola</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="rgba(245,166,35,.15)"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Você pergunta direto para mim e para o time que opera</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- AGENDA -->
+<section class="dec" id="agenda">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Programação do dia</span>
+      <h2>Todas as áreas de uma operação de minimercado em <span class="hl">um dia</span></h2>
+      <p>Comercial, produtos, operação e financeiro. A gente passa por cada área do negócio no lugar onde ela acontece: no centro de distribuição e dentro da loja.</p>
+    </div>
+    <div class="agenda">
+      <div class="slot">
+        <time>08h00</time>
+        <div><h3>Credenciamento e café</h3><p>Chegada, crachá e conversa com os outros empreendedores da turma.</p></div>
+      </div>
+      <div class="slot">
+        <time>08h30</time>
+        <div><h3>Abertura: como funciona uma operação com mais de 120 mercados</h3><p>O mapa das áreas do negócio e como elas se conectam, do primeiro contrato à rede inteira.</p></div>
+      </div>
+      <div class="slot big">
+        <time>09h00</time>
+        <div><span class="tag">No centro de distribuição</span><h3>Operação e logística</h3><p>Você anda pelo nosso CD e vê como a mercadoria chega, fica guardada e vai para as lojas.</p>
+          <ul><li>Recebimento, armazenagem e controle de estoque</li><li>Compras: quanto comprar, fornecedores e negociação</li><li>Separação e reposição: frequência e rotas</li><li>Perdas e furto: como controlar</li></ul></div>
+      </div>
+      <div class="slot">
+        <time>10h30</time>
+        <div><h3>Comercial e expansão</h3><p>Como conseguir os pontos e fechar contrato.</p>
+          <ul><li>Onde encontrar condomínios e empresas</li><li>Como conseguir o contato do síndico</li><li>Visita técnica, proposta e repasse</li><li>Objeções e assembleia</li><li>O que precisa estar no contrato</li></ul></div>
+      </div>
+      <div class="slot">
+        <time>12h00</time>
+        <div><h3>Pausa para almoço</h3><p>E deslocamento até a loja que vamos visitar.</p></div>
+      </div>
+      <div class="slot big">
+        <time>13h30</time>
+        <div><span class="tag">Na loja</span><h3>Produtos e trade marketing</h3><p>Dentro de uma loja em funcionamento, olhando cada decisão com você.</p>
+          <ul><li>Mix de produtos: o que vende e o que só ocupa espaço</li><li>Organização, exposição e layout da loja</li><li>Planograma e estoque inicial</li><li>Precificação</li><li>Cronograma de implantação de uma loja nova</li></ul></div>
+      </div>
+      <div class="slot">
+        <time>15h30</time>
+        <div><h3>Financeiro e indicadores</h3><p>Como olhar os números da sua empresa e saber se cada loja dá lucro.</p>
+          <ul><li>A DRE do minimercado, linha por linha</li><li>Fluxo de caixa e conciliação</li><li>Os indicadores que eu acompanho toda semana</li><li>Como estruturar a análise para a sua rede</li></ul></div>
+      </div>
+      <div class="slot">
+        <time>16h45</time>
+        <div><h3>Gestão e crescimento</h3><p>O que muda quando você sai de uma loja para várias.</p>
+          <ul><li>Quando contratar cada função</li><li>Como sair da operação do dia a dia</li><li>Planejar a expansão com os pés no chão</li></ul></div>
+      </div>
+      <div class="slot">
+        <time>17h30</time>
+        <div><h3>Perguntas abertas e autógrafos</h3><p>Tempo livre para tirar dúvidas sobre o seu caso. Você leva meu livro autografado.</p></div>
+      </div>
+    </div>
+    <p class="agenda-note">Horários aproximados. A programação pode ter pequenos ajustes no dia.</p>
+  </div>
+</section>
+
+<!-- O QUE VOCÊ LEVA -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">O que está incluído</span>
+      <h2>Tudo o que você tem nesse dia</h2>
+    </div>
+    <div class="aula-grid">
+      <div class="check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="rgba(245,166,35,.15)"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Acesso ao centro de distribuição</b><span>Os bastidores que nunca aparecem nas redes sociais.</span></div></div>
+      <div class="check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="rgba(245,166,35,.15)"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Visita guiada a uma loja</b><span>Organização, mix e preço explicados na frente da gôndola.</span></div></div>
+      <div class="check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="rgba(245,166,35,.15)"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Todas as áreas do negócio</b><span>Comercial, produtos, operação, financeiro e gestão em um dia.</span></div></div>
+      <div class="check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="rgba(245,166,35,.15)"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Perguntas direto comigo</b><span>Turma de 20 pessoas para dar tempo de olhar o seu caso.</span></div></div>
+      <div class="check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="rgba(245,166,35,.15)"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Meu livro autografado</b><span>Presente para cada participante, entregue no dia.</span></div></div>
+      <div class="check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="rgba(245,166,35,.15)"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Networking com a turma</b><span>Um dia inteiro com gente que está no mesmo caminho que você.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EDIÇÕES ANTERIORES -->
+<section class="dec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Não é a primeira vez</span>
+      <h2>Como foram as imersões anteriores</h2>
+      <p>A gente já abriu a caixa preta da empresa para outras turmas de empresários que estavam entrando no setor ou já tinham loja.</p>
+    </div>
+    <div class="prev-grid">
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/eUaOTK7W4Ok?rel=0" title="Imersão Presencial - Mentoria Mercado Autônomo Milionário" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+      <div style="display:grid;gap:16px">
+        <div class="check" style="display:block"><b style="font-size:16px;line-height:1.5">"Comecei a mentoria tem cinco semanas e já estou com três contratos fechados."</b><span>Participante da imersão de 2025</span></div>
+        <div class="check" style="display:block"><b style="font-size:16px;line-height:1.5">"Quando você compra o conhecimento da operação, ninguém nunca tira isso de você."</b><span>Participante da imersão de 2025</span></div>
+        <p style="font-size:12.5px;color:#64748B">Relatos individuais. Resultados variam conforme execução, ponto e gestão.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM -->
+<section class="story">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Para quem é</span>
+      <h2>Esse dia é para você se...</h2>
+    </div>
+    <div class="fit-grid">
+      <div class="fit yes">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="rgba(245,166,35,.2)"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>É para você</h3>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Quer abrir seu <b>primeiro minimercado autônomo</b> e prefere ver uma operação real antes de investir</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Já tem loja e quer <b>organizar compras, preço e financeiro</b> para crescer</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Quer trazer <b>sócio ou cônjuge</b> para decidirem juntos, vendo a mesma coisa</span></li>
+        </ul>
+      </div>
+      <div class="fit no">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="rgba(148,163,184,.15)"/><path d="M8.5 8.5l7 7M15.5 8.5l-7 7" stroke="#9CA9BE" stroke-width="2.4" stroke-linecap="round"/></svg>Não é para você</h3>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M8.5 8.5l7 7M15.5 8.5l-7 7" stroke="#64748B" stroke-width="2.4" stroke-linecap="round"/></svg><span>Procura dinheiro fácil sem operar</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M8.5 8.5l7 7M15.5 8.5l-7 7" stroke="#64748B" stroke-width="2.4" stroke-linecap="round"/></svg><span>Quer só palestra motivacional</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M8.5 8.5l7 7M15.5 8.5l-7 7" stroke="#64748B" stroke-width="2.4" stroke-linecap="round"/></svg><span>Não pode estar em Campinas/SP no sábado, 27 de fevereiro</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="offer" id="ingresso">
+  <div class="wrap">
+    <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+      <span class="eyebrow">Garanta sua cadeira</span>
+      <h2>Escolha como você vai</h2>
+      <p>Sábado, 27 de fevereiro de 2027, em Campinas/SP. O endereço é enviado só para quem garantir a cadeira.</p>
+    </div>
+    <div class="price-grid">
+      <div class="pcard main">
+        <span class="ribbon">Mais escolhido</span>
+        <h3>1 cadeira</h3>
+        <p class="who">Você no dia inteiro de imersão</p>
+        <div class="val">R$ 1.499</div>
+        <p class="cond">ou em até 12x no cartão · PIX</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Centro de distribuição + visita à loja</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Comercial, produtos, operação e financeiro</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Livro autografado</li>
+        </ul>
+        <a class="btn" href="https://clkdmg.site/pay/evento-presencial-1499">Garantir minha cadeira</a>
+      </div>
+      <div class="pcard">
+        <h3>+ Sócio ou cônjuge</h3>
+        <p class="who">Leve a segunda pessoa</p>
+        <div class="val"><small>+</small> R$ 500</div>
+        <p class="cond">total de R$ 1.999 para os dois</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Mesmo dia completo para os dois</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Você adiciona no próprio checkout, com um clique</li>
+        </ul>
+        <a class="btn ghost" href="https://clkdmg.site/pay/evento-presencial-1499">Ir para o checkout</a>
+      </div>
+      <div class="pcard">
+        <h3>3 pessoas ou mais</h3>
+        <p class="who">Sócios, família ou equipe</p>
+        <div class="val" style="font-size:28px;line-height:1.2">Condição especial</div>
+        <p class="cond">fale com o nosso time</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>A gente monta o grupo com você</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7.5 12.5l3 3 6-6.5" stroke="#F5A623" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Sujeito às cadeiras disponíveis</li>
+        </ul>
+        <a class="btn ghost" href="https://wa.me/5582987531980?text=Ol%C3%A1%21%20Quero%20levar%203%20ou%20mais%20pessoas%20na%20Imers%C3%A3o%20Presencial%20de%2027/02%20em%20Campinas.%20Pode%20me%20passar%20as%20condi%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Falar com o time no WhatsApp</a>
+      </div>
+    </div>
+    <p class="scarcity">Turma limitada a <b>20 cadeiras</b>. Quando fechar, a próxima data ainda não está marcada.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="wrap" style="max-width:820px">
+    <div class="sec-head">
+      <span class="eyebrow">Dúvidas</span>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <details><summary>Onde vai ser?</summary><p>Em Campinas/SP. Por segurança da operação, o endereço do centro de distribuição é enviado só para quem garantir a cadeira.</p></details>
+    <details><summary>Que horas começa e termina?</summary><p>Das 8h às 18h, aproximadamente, no sábado, 27 de fevereiro de 2027.</p></details>
+    <details><summary>Preciso já ter um minimercado?</summary><p>Não. O dia serve tanto para quem ainda vai abrir a primeira loja quanto para quem já opera e quer organizar a casa para crescer.</p></details>
+    <details><summary>Posso levar meu sócio ou cônjuge?</summary><p>Pode. No checkout você adiciona a segunda pessoa por mais R$ 500, num total de R$ 1.999 para os dois.</p></details>
+    <details><summary>E se eu quiser levar 3 pessoas ou mais?</summary><p>Fale com o nosso time pelo botão "Falar com o time no WhatsApp". A gente monta uma condição para o grupo, de acordo com as cadeiras disponíveis.</p></details>
+    <details><summary>Quais as formas de pagamento?</summary><p>Cartão de crédito em até 12x ou PIX.</p></details>
+    <details><summary>Por que só 20 cadeiras?</summary><p>Porque a gente entra no centro de distribuição e numa loja de verdade. Com mais gente, ninguém vê direito e não sobra tempo para as suas perguntas.</p></details>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final">
+  <div class="wrap">
+    <div class="box">
+      <h2>Veja de perto como funciona uma operação com <span class="hl">mais de 120 mercados</span></h2>
+      <p>Um sábado inteiro comigo, do centro de distribuição até a gôndola. Só 20 cadeiras.</p>
+      <a class="btn" href="#ingresso">Quero garantir minha cadeira
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="#12100B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <div class="btn-note">R$ 1.499 em até 12x · + R$ 500 para levar sócio ou cônjuge</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">Ivan Damha · Mentoria MAM</div>
+    <p>Imersão presencial de conteúdo educacional. Os números citados se referem à operação do Ivan Damha e não são promessa de resultado: resultados variam conforme execução, ponto e gestão de cada negócio.</p>
+  </div>
+</footer>
+
+<script>
+// Aftermovie: cole aqui o ID do vídeo do YouTube (o trecho depois de "v=" ou de "youtu.be/")
+var AFTERMOVIE_YT_ID = "nkKje0XFqmM";
+if (AFTERMOVIE_YT_ID) {
+  document.getElementById("aftermovie").innerHTML =
+    '<iframe src="https://www.youtube-nocookie.com/embed/' + AFTERMOVIE_YT_ID +
+    '?rel=0" title="Aftermovie da imersão presencial" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
+}
+</script>
+</body>
+</html>
